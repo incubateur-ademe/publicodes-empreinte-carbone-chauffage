@@ -6,19 +6,14 @@ FE . électricité:
   unité: kgCO2e/kWh
 
 FE . gaz:
-  titre: Facteur d'émission gaz naturel
-  formule: 0.215
+  titre: Facteur d'émission gaz naturel (kgCO2e/kWh PCI)
+  formule: 0.24
   unité: kgCO2e/kWh
   note: |
-    Il s'agit de kgCO2e/kWh *PCS*.
+    Base Empreinte: Gaz naturel - 2022/mix moyen/consommation (en kWh PCI)
 
-    On raisonne en PCS (Pouvoir Calorifique Supérieur) et non en PCI (Pouvoir Calorifique Inférieur), car le PCS est utilisé en tant que coefficient de conversion dans les factures pour convertir le volume de gaz utilisé en kWh :
-    on fait l'hypothèse que la chaudière gaz récupère bien la chaleur latente de condensation.
-
-    Base Empreinte: Gaz naturel - 2022/mix moyen/consommation (en kWh PCS) (pas de chiffre plus récent 10/2025).
-
-FE . bûches:
-  titre: Facteur d'émission bois bûches
+FE . poêle bûches:
+  titre: Empreinte combustion poêle bûches
   formule: 0.0460
   unité: kgCO2e/kWh
   note: |
@@ -27,8 +22,18 @@ FE . bûches:
     Cependant, les facteurs d'émissions E+/C- suivent des règles d'élaboration parfois différentes des règles de calcul de la Base Empreinte.
     Il est donc probable que ce facteur d'émission sous-estime légèrement l'impact GES de la consommation d'un kWh de bois bûche en ne prenant pas en compte les émissions de méthane imbrulé.
 
-FE . granulés:
-  titre: Facteur d'émission bois granulés
+FE . chaudière bûches:
+  titre: Empreinte chaudière bois bûches
+  formule: 0.0320
+  unité: kgCO2e/kWh
+  note: |
+    Attention : faute de facteur d'émission de statut "validé générique" pour le bois bûche dans la Base Empreinte, nous optons pour un facteur d'émission "validé spécifique"
+    (initiative E+/C- = label Energie Positive et Réduction Carbone), afin d'assurer une certaine cohérence pour l'utilisateur parcourant le modèle de calcul.
+    Cependant, les facteurs d'émissions E+/C- suivent des règles d'élaboration parfois différentes des règles de calcul de la Base Empreinte.
+    Il est donc probable que ce facteur d'émission sous-estime légèrement l'impact GES de la consommation d'un kWh de bois bûche en ne prenant pas en compte les émissions de méthane imbrulé.
+
+FE . poêle granulés:
+  titre: Empreinte combustion poêle granulés
   formule: 0.0320
   unité: kgCO2e/kWh
   note: |
@@ -37,8 +42,17 @@ FE . granulés:
     Cependant, les facteurs d'émissions E+/C- suivent des règles d'élaboration parfois différentes des règles de calcul de la Base Empreinte.
     Il est donc probable que ce facteur d'émission sous-estime légèrement l'impact GES de la consommation d'un kWh de bois bûche en ne prenant pas en compte les émissions de méthane imbrulé.
 
+FE . chaudière granulés:
+  titre: Empreinte combustion chaudière granulés
+  formule: 0.0270
+  unité: kgCO2e/kWh
+  note: |
+    Attention : faute de facteur d'émission de statut "validé générique" pour le bois granulés dans la Base Empreinte, nous optons pour un facteur d'émission "validé spécifique"
+    (initiative E+/C- = label Energie Positive et Réduction Carbone), afin d'assurer une certaine cohérence pour l'utilisateur parcourant le modèle de calcul.
+    Cependant, les facteurs d'émissions E+/C- suivent des règles d'élaboration parfois différentes des règles de calcul de la Base Empreinte.
+    Il est donc probable que ce facteur d'émission sous-estime légèrement l'impact GES de la consommation d'un kWh de bois bûche en ne prenant pas en compte les émissions de méthane imbrulé.
+
 FE . fioul:
-  titre: Facteur d'émission fioul domestique
   formule: 0.323
   unité: kgCO2e/kWh
   note: |

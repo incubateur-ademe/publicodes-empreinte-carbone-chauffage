@@ -1,6 +1,6 @@
 CEREN:
   description: |
-    Ce modèle est basé sur le jeu de données du Ceren et SDES [Consommation d'énergie par usage du résidentiel](https://www.statistiques.developpement-durable.gouv.fr/consommation-denergie-par-usage-du-residentiel), pour l'année 2023.
+    Ce modèle est basé sur le jeu de données du Ceren et SDES [Consommation d'énergie par usage du résidentiel](https://www.statistiques.developpement-durable.gouv.fr/consommation-denergie-par-usage-du-residentiel), pour l'année 2024.
 
     L'excel SDES-CEREN nous donne accès aux surfaces des logements par énergie dont c'est la source principale d'un côté et de la consommation totale par énergie principale et appoint de l'autre. Combiner ces données a tendance à augmenter la consommation par m2. Nous utilisons les ratios suivants, fournis par le CEREN, pour différencier, dans la consommation totale, ce qui relève du chauffage principal et de l'appoint (données utilisables uniquement dans notre modèle).
 
@@ -15,7 +15,7 @@ CEREN:
     Quelques remarques:
       
       1) Il y a un nombre important de PAC AIR/AIR que le Ceren classe en équipement de chauffage associé, ce qui explique le taux de 74%
-      2) Les données de 2024 publiées par le SDES feront apparaitre des consommations de chauffage d’électricité par effet Joule sensiblement supérieures à celles de 2023 suit à la refonte du modèle de consommation par usage.
+      2) Les données de 2024 publiées par le SDES font apparaitre des consommations de chauffage d’électricité par effet Joule sensiblement supérieures à celles de 2023, suite à la refonte du modèle de consommation par usage.
 
 CEREN . saisie surface:
   question: Souhaitez-vous personaliser la surface moyenne du logement ?
@@ -42,12 +42,12 @@ CEREN . surface totale:
   note: Surface totale habitable en France
 
 CEREN . surface totale appartements:
-  formule: 872718132
+  formule: 887277335
   unité: m2
   note: Surface totale habitable en France
 
 CEREN . surface totale maisons:
-  formule: 1909015144
+  formule: 1923019639
   unité: m2
   note: Surface totale habitable en France
 
@@ -57,11 +57,11 @@ CEREN . nombre logements:
 
 CEREN . nombre appartements:
   titre: Nombre d'appartements en France
-  formule: 13489038
+  formule: 13684049
 
 CEREN . nombre maisons:
   titre: Nombre de maisons en France
-  formule: 16916999
+  formule: 17007673
 
 CEREN . surface:
   titre: Surface totale par somme des énergies
@@ -83,31 +83,31 @@ CEREN . surface . électricité:
   unité: m2
 
 CEREN . surface . électricité hors PAC:
-  formule: 705753117
+  formule: 710570279
   unité: m2
 
 CEREN . surface . électricité PAC:
-  formule: 342034860
+  formule: 391944228
   unité: m2
 
 CEREN . surface . gaz:
-  formule: 954498123
+  formule: 944453881
   unité: m2
 
 CEREN . surface . fioul:
-  formule: 250118076
+  formule: 223938506
   unité: m2
 
 CEREN . surface . bois:
-  formule: 365026770
+  formule: 372776921
   unité: m2
 
 CEREN . surface . réseau de chaleur:
-  formule: 107964972
+  formule: 111196344
   unité: m2
 
 CEREN . surface . GPL:
-  formule: 46304442
+  formule: 45360119
   unité: m2
 
 CEREN . surface . part électricité:
@@ -187,12 +187,12 @@ CEREN . chauffage . consommation électricité . chauffage:
 
 CEREN . chauffage . consommation électricité hors PAC . chauffage:
   titre: conso électrique hors PAC liée au chauffage
-  formule: 32767771470
+  formule: 34459046350
   unité: kWh
 
 CEREN . chauffage . consommation électricité PAC . chauffage:
   titre: conso électrique via PAC liée au chauffage
-  formule: 10764437339
+  formule: 10551041768
   unité: kWh
 
 CEREN . chauffage . consommation électricité . ecs:
@@ -205,17 +205,17 @@ CEREN . chauffage . consommation électricité . ecs:
 
 CEREN . chauffage . consommation électricité hors PAC . ecs:
   titre: conso électrique hors PAC liée à l'eau chaude sanitaire
-  formule: 15371034254
+  formule: 22920677670
   unité: kWh
 
 CEREN . chauffage . consommation électricité PAC . ecs:
   titre: conso électrique via PAC liée à l'eau chaude sanitaire
-  formule: 1223271923
+  formule: 1419007367
   unité: kWh
 
 CEREN . chauffage . consommation électricité . cuisson:
   titre: conso électrique liée à la cuisson
-  formule: 12675049858
+  formule: 9329987592
   unité: kWh
 
 CEREN . chauffage . consommation électricité cuisson par m2:
@@ -232,17 +232,17 @@ CEREN . chauffage . consommation gaz:
 
 CEREN . chauffage . consommation gaz . chauffage:
   titre: conso gaz liée au chauffage
-  formule: 79188175605
+  formule: 81257758784
   unité: kWh
 
 CEREN . chauffage . consommation gaz . ecs:
   titre: conso gaz liée à l'eau chaude sanitaire
-  formule: 12567904383
+  formule: 12973144221
   unité: kWh
 
 CEREN . chauffage . consommation gaz . cuisson:
   titre: conso gaz liée à la cuisson
-  formule: 7262314502
+  formule: 7532013463
   unité: kWh
 
 CEREN . chauffage . consommation moyenne gaz cuisson:
@@ -265,12 +265,12 @@ CEREN . chauffage . consommation fioul . part appoint:
 
 CEREN . chauffage . consommation fioul . chauffage:
   titre: conso fioul liée au chauffage
-  formule: 27080257431
+  formule: 25893030525
   unité: kWh
 
 CEREN . chauffage . consommation fioul . ecs:
   titre: conso fioul liée à l'eau chaude sanitaire
-  formule: 3479038952
+  formule: 3316702900
   unité: kWh
 
 CEREN . chauffage . consommation bois:
@@ -288,12 +288,12 @@ CEREN . chauffage . consommation bois . part appoint:
 
 CEREN . chauffage . consommation bois . chauffage:
   titre: conso bois liée au chauffage
-  formule: 67495214834
+  formule: 65153416024
   unité: kWh
 
 CEREN . chauffage . consommation bois . ecs:
   titre: conso bois liée à l'eau chaude sanitaire
-  formule: 681666471
+  formule: 660663559
   unité: kWh
 
 CEREN . chauffage . consommation réseau de chaleur:
@@ -305,12 +305,12 @@ CEREN . chauffage . consommation réseau de chaleur:
 
 CEREN . chauffage . consommation réseau de chaleur . chauffage:
   titre: conso réseau de chaleur liée au chauffage
-  formule: 10583771417
+  formule: 13401216880
   unité: kWh
 
 CEREN . chauffage . consommation réseau de chaleur . ecs:
   titre: conso réseau de chaleur liée à l'eau chaude sanitaire
-  formule: 3540333431
+  formule: 1308193519
   unité: kWh
 
 CEREN . chauffage . consommation GPL:
@@ -323,17 +323,17 @@ CEREN . chauffage . consommation GPL:
 
 CEREN . chauffage . consommation GPL . chauffage:
   titre: conso GPL liée au chauffage
-  formule: 3183923897
+  formule: 3444082681
   unité: kWh
 
 CEREN . chauffage . consommation GPL . ecs:
   titre: conso GPL liée à l'eau chaude sanitaire
-  formule: 472256142
+  formule: 477378868
   unité: kWh
 
 CEREN . chauffage . consommation GPL . cuisson:
   titre: conso GPL liée à la cuisson
-  formule: 3329319018
+  formule: 3449827721
   unité: kWh
 
 CEREN . chauffage . consommation électricité par m2:
@@ -394,12 +394,12 @@ CEREN . consommation électricité climatisation par m2:
 
 CEREN . consommation électricité autre . spécifique:
   titre: conso électrique liée aux usages spécifiques (éclairage, appareils électriques, etc.)
-  formule: 73037440099
+  formule: 67154707734
   unité: kWh
 
 CEREN . consommation électricité autre . climatisation:
   titre: conso électrique liée à la climatisation
-  formule: 2141336346
+  formule: 2594767365
   unité: kWh
 
 CEREN . part climatisation électricité:
